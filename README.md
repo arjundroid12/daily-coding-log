@@ -8,15 +8,15 @@
 
 ## 📅 Today — Sunday, November 29, 2026 (Day 154)
 
-### 🧠 Challenge: Valid Parentheses
-**Easy** · Stacks
+### 🧠 Challenge: Count Vowels
+**Easy** · Strings / Regex
 
-Given a string containing just the characters `(`, `)`, `{`, `}`, `[`, `]`, determine if the input string is valid. Open brackets must be closed by the same type, in the correct order.
+Count the number of vowels (a, e, i, o, u) in a string. Case-insensitive.
 
 👉 [Full challenge + solution](./logs/2026-11-29.md)
 
-### 💡 Tip: Use `structuredClone()` for deep copies
-Stop writing `JSON.parse(JSON.stringify(obj))` — it loses Dates, Maps, Sets, undefined, functions, and chokes on circular refs.
+### 💡 Tip: Use `??=` and `||=` for conditional assignment
+ES2021 added compound assignment for nullish and logical OR:
 
 ---
 
