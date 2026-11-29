@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-153-blue)
+![Day](https://img.shields.io/badge/day-154-blue)
 
-## 📅 Today — Saturday, November 28, 2026 (Day 153)
+## 📅 Today — Sunday, November 29, 2026 (Day 154)
 
-### 🧠 Challenge: Count Character Frequencies
-**Easy** · Strings / Hash Maps
+### 🧠 Challenge: Fibonacci (Efficient)
+**Medium** · Dynamic Programming
 
-Return an object mapping each character in a string to its frequency. Case-sensitive.
+Return the nth Fibonacci number. F(0) = 0, F(1) = 1, F(n) = F(n-1) + F(n-2). Handle n up to 50 efficiently.
 
-👉 [Full challenge + solution](./logs/2026-11-28.md)
+👉 [Full challenge + solution](./logs/2026-11-29.md)
 
-### 💡 Tip: `Array.prototype.at()` for negative indexing
-Forget `arr[arr.length - 1]` — use `.at(-1)`.
+### 💡 Tip: `Object.entries()` for key-value iteration
+Iterating an object's entries is cleaner than `for...in` + `hasOwnProperty` check:
 
 ---
 
@@ -24,6 +24,7 @@ Forget `arr[arr.length - 1]` — use `.at(-1)`.
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-11-29](./logs/2026-11-29.md)
 - [2026-11-28](./logs/2026-11-28.md)
 - [2026-11-27](./logs/2026-11-27.md)
 - [2026-11-26](./logs/2026-11-26.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-11-18](./logs/2026-11-18.md)
 - [2026-11-17](./logs/2026-11-17.md)
 - [2026-11-16](./logs/2026-11-16.md)
-- [2026-11-15](./logs/2026-11-15.md)
 
 ---
 
