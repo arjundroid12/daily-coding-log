@@ -8,15 +8,15 @@
 
 ## 📅 Today — Tuesday, December 1, 2026 (Day 156)
 
-### 🧠 Challenge: Two Sum
-**Easy** · Arrays / Hash Maps
+### 🧠 Challenge: Reverse a String
+**Easy** · Strings
 
-Given an array of integers `nums` and an integer `target`, return the indices of the two numbers such that they add up to `target`.
+Reverse a string without using the built-in `.reverse()` method.
 
 👉 [Full challenge + solution](./logs/2026-12-01.md)
 
-### 💡 Tip: Use `Array.prototype.findLast()` and `.findLastIndex()`
-ES2023 added `findLast` / `findLastIndex` — find the LAST matching element without reversing:
+### 💡 Tip: Use `Array.from()` with a mapper for clean transforms
+`Array.from()` accepts a map function as its second argument — cleaner than `.map()` after `.fill()`.
 
 ---
 
