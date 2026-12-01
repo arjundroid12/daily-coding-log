@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-154-blue)
+![Day](https://img.shields.io/badge/day-156-blue)
 
-## 📅 Today — Sunday, November 29, 2026 (Day 154)
+## 📅 Today — Tuesday, December 1, 2026 (Day 156)
 
-### 🧠 Challenge: Count Vowels
-**Easy** · Strings / Regex
+### 🧠 Challenge: Two Sum
+**Easy** · Arrays / Hash Maps
 
-Count the number of vowels (a, e, i, o, u) in a string. Case-insensitive.
+Given an array of integers `nums` and an integer `target`, return the indices of the two numbers such that they add up to `target`.
 
-👉 [Full challenge + solution](./logs/2026-11-29.md)
+👉 [Full challenge + solution](./logs/2026-12-01.md)
 
-### 💡 Tip: Use `??=` and `||=` for conditional assignment
-ES2021 added compound assignment for nullish and logical OR:
+### 💡 Tip: Use `Array.prototype.findLast()` and `.findLastIndex()`
+ES2023 added `findLast` / `findLastIndex` — find the LAST matching element without reversing:
 
 ---
 
@@ -24,6 +24,7 @@ ES2021 added compound assignment for nullish and logical OR:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-01](./logs/2026-12-01.md)
 - [2026-11-29](./logs/2026-11-29.md)
 - [2026-11-28](./logs/2026-11-28.md)
 - [2026-11-27](./logs/2026-11-27.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-11-19](./logs/2026-11-19.md)
 - [2026-11-18](./logs/2026-11-18.md)
 - [2026-11-17](./logs/2026-11-17.md)
-- [2026-11-16](./logs/2026-11-16.md)
 
 ---
 
