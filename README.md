@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-156-blue)
+![Day](https://img.shields.io/badge/day-157-blue)
 
-## 📅 Today — Tuesday, December 1, 2026 (Day 156)
+## 📅 Today — Wednesday, December 2, 2026 (Day 157)
 
-### 🧠 Challenge: Reverse a String
-**Easy** · Strings
+### 🧠 Challenge: Sum of Digits
+**Easy** · Math / Loops
 
-Reverse a string without using the built-in `.reverse()` method.
+Given a non-negative integer, return the sum of its digits.
 
-👉 [Full challenge + solution](./logs/2026-12-01.md)
+👉 [Full challenge + solution](./logs/2026-12-02.md)
 
-### 💡 Tip: Use `Array.from()` with a mapper for clean transforms
-`Array.from()` accepts a map function as its second argument — cleaner than `.map()` after `.fill()`.
+### 💡 Tip: Use `crypto.randomUUID()` for IDs, not `Math.random()`
+For unique IDs, use the built-in crypto module:
 
 ---
 
@@ -24,6 +24,7 @@ Reverse a string without using the built-in `.reverse()` method.
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-02](./logs/2026-12-02.md)
 - [2026-12-01](./logs/2026-12-01.md)
 - [2026-11-29](./logs/2026-11-29.md)
 - [2026-11-28](./logs/2026-11-28.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-11-20](./logs/2026-11-20.md)
 - [2026-11-19](./logs/2026-11-19.md)
 - [2026-11-18](./logs/2026-11-18.md)
-- [2026-11-17](./logs/2026-11-17.md)
 
 ---
 
