@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-157-blue)
+![Day](https://img.shields.io/badge/day-158-blue)
 
-## 📅 Today — Wednesday, December 2, 2026 (Day 157)
+## 📅 Today — Thursday, December 3, 2026 (Day 158)
 
-### 🧠 Challenge: Sum of Digits
-**Easy** · Math / Loops
+### 🧠 Challenge: Count Vowels
+**Easy** · Strings / Regex
 
-Given a non-negative integer, return the sum of its digits.
+Count the number of vowels (a, e, i, o, u) in a string. Case-insensitive.
 
-👉 [Full challenge + solution](./logs/2026-12-02.md)
+👉 [Full challenge + solution](./logs/2026-12-03.md)
 
-### 💡 Tip: Use `crypto.randomUUID()` for IDs, not `Math.random()`
-For unique IDs, use the built-in crypto module:
+### 💡 Tip: `Array.prototype.at()` for negative indexing
+Forget `arr[arr.length - 1]` — use `.at(-1)`.
 
 ---
 
@@ -24,6 +24,7 @@ For unique IDs, use the built-in crypto module:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-03](./logs/2026-12-03.md)
 - [2026-12-02](./logs/2026-12-02.md)
 - [2026-12-01](./logs/2026-12-01.md)
 - [2026-11-29](./logs/2026-11-29.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-11-21](./logs/2026-11-21.md)
 - [2026-11-20](./logs/2026-11-20.md)
 - [2026-11-19](./logs/2026-11-19.md)
-- [2026-11-18](./logs/2026-11-18.md)
 
 ---
 
