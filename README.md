@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-159-blue)
+![Day](https://img.shields.io/badge/day-160-blue)
 
-## 📅 Today — Friday, December 4, 2026 (Day 159)
+## 📅 Today — Saturday, December 5, 2026 (Day 160)
 
-### 🧠 Challenge: Sum of Digits
-**Easy** · Math / Loops
+### 🧠 Challenge: Merge Two Sorted Arrays
+**Medium** · Arrays / Two Pointers
 
-Given a non-negative integer, return the sum of its digits.
+Given two sorted arrays `a` and `b`, merge them into a single sorted array.
 
-👉 [Full challenge + solution](./logs/2026-12-04.md)
+👉 [Full challenge + solution](./logs/2026-12-05.md)
 
-### 💡 Tip: Destructure with default values and renames
-You can provide defaults AND rename in one go:
+### 💡 Tip: Top-level `await` works in ES modules
+In `.mjs` files (or with `"type": "module"` in package.json), you can use `await` at the top level — no wrapping IIFE needed:
 
 ---
 
@@ -24,6 +24,7 @@ You can provide defaults AND rename in one go:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-05](./logs/2026-12-05.md)
 - [2026-12-04](./logs/2026-12-04.md)
 - [2026-12-03](./logs/2026-12-03.md)
 - [2026-12-02](./logs/2026-12-02.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-11-23](./logs/2026-11-23.md)
 - [2026-11-22](./logs/2026-11-22.md)
 - [2026-11-21](./logs/2026-11-21.md)
-- [2026-11-20](./logs/2026-11-20.md)
 
 ---
 
