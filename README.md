@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-160-blue)
+![Day](https://img.shields.io/badge/day-161-blue)
 
-## 📅 Today — Saturday, December 5, 2026 (Day 160)
+## 📅 Today — Sunday, December 6, 2026 (Day 161)
 
-### 🧠 Challenge: Merge Two Sorted Arrays
-**Medium** · Arrays / Two Pointers
+### 🧠 Challenge: Reverse a String
+**Easy** · Strings
 
-Given two sorted arrays `a` and `b`, merge them into a single sorted array.
+Reverse a string without using the built-in `.reverse()` method.
 
-👉 [Full challenge + solution](./logs/2026-12-05.md)
+👉 [Full challenge + solution](./logs/2026-12-06.md)
 
-### 💡 Tip: Top-level `await` works in ES modules
-In `.mjs` files (or with `"type": "module"` in package.json), you can use `await` at the top level — no wrapping IIFE needed:
+### 💡 Tip: Destructure with default values and renames
+You can provide defaults AND rename in one go:
 
 ---
 
@@ -24,6 +24,7 @@ In `.mjs` files (or with `"type": "module"` in package.json), you can use `await
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-06](./logs/2026-12-06.md)
 - [2026-12-05](./logs/2026-12-05.md)
 - [2026-12-04](./logs/2026-12-04.md)
 - [2026-12-03](./logs/2026-12-03.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-11-24](./logs/2026-11-24.md)
 - [2026-11-23](./logs/2026-11-23.md)
 - [2026-11-22](./logs/2026-11-22.md)
-- [2026-11-21](./logs/2026-11-21.md)
 
 ---
 
