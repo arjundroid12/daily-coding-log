@@ -8,15 +8,15 @@
 
 ## 📅 Today — Sunday, December 6, 2026 (Day 161)
 
-### 🧠 Challenge: Reverse a String
-**Easy** · Strings
+### 🧠 Challenge: Binary Search
+**Medium** · Search Algorithms
 
-Reverse a string without using the built-in `.reverse()` method.
+Given a sorted array and a target value, return the index of the target (or -1 if not found). Must be O(log n) time.
 
 👉 [Full challenge + solution](./logs/2026-12-06.md)
 
-### 💡 Tip: Destructure with default values and renames
-You can provide defaults AND rename in one go:
+### 💡 Tip: Bit-shift for integer division by powers of 2
+Bit-shifting is faster than `Math.floor(n / 2)`:
 
 ---
 
