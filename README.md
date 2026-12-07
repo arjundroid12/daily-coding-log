@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-161-blue)
+![Day](https://img.shields.io/badge/day-162-blue)
 
-## 📅 Today — Sunday, December 6, 2026 (Day 161)
+## 📅 Today — Monday, December 7, 2026 (Day 162)
 
-### 🧠 Challenge: Binary Search
-**Medium** · Search Algorithms
+### 🧠 Challenge: Capitalise Each Word
+**Easy** · Strings
 
-Given a sorted array and a target value, return the index of the target (or -1 if not found). Must be O(log n) time.
+Given a sentence, capitalise the first letter of each word.
 
-👉 [Full challenge + solution](./logs/2026-12-06.md)
+👉 [Full challenge + solution](./logs/2026-12-07.md)
 
-### 💡 Tip: Bit-shift for integer division by powers of 2
-Bit-shifting is faster than `Math.floor(n / 2)`:
+### 💡 Tip: Use `Array.prototype.findLast()` and `.findLastIndex()`
+ES2023 added `findLast` / `findLastIndex` — find the LAST matching element without reversing:
 
 ---
 
@@ -24,6 +24,7 @@ Bit-shifting is faster than `Math.floor(n / 2)`:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-07](./logs/2026-12-07.md)
 - [2026-12-06](./logs/2026-12-06.md)
 - [2026-12-05](./logs/2026-12-05.md)
 - [2026-12-04](./logs/2026-12-04.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-11-25](./logs/2026-11-25.md)
 - [2026-11-24](./logs/2026-11-24.md)
 - [2026-11-23](./logs/2026-11-23.md)
-- [2026-11-22](./logs/2026-11-22.md)
 
 ---
 
