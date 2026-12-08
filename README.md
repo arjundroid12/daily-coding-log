@@ -8,15 +8,15 @@
 
 ## 📅 Today — Tuesday, December 8, 2026 (Day 163)
 
-### 🧠 Challenge: Two Sum
-**Easy** · Arrays / Hash Maps
+### 🧠 Challenge: Reverse a String
+**Easy** · Strings
 
-Given an array of integers `nums` and an integer `target`, return the indices of the two numbers such that they add up to `target`.
+Reverse a string without using the built-in `.reverse()` method.
 
 👉 [Full challenge + solution](./logs/2026-12-08.md)
 
-### 💡 Tip: Optional chaining `?.` is your friend
-Replace verbose `&&` chains with `?.`:
+### 💡 Tip: Bit-shift for integer division by powers of 2
+Bit-shifting is faster than `Math.floor(n / 2)`:
 
 ---
 
