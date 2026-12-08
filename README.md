@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-162-blue)
+![Day](https://img.shields.io/badge/day-163-blue)
 
-## 📅 Today — Monday, December 7, 2026 (Day 162)
+## 📅 Today — Tuesday, December 8, 2026 (Day 163)
 
-### 🧠 Challenge: Capitalise Each Word
-**Easy** · Strings
+### 🧠 Challenge: Two Sum
+**Easy** · Arrays / Hash Maps
 
-Given a sentence, capitalise the first letter of each word.
+Given an array of integers `nums` and an integer `target`, return the indices of the two numbers such that they add up to `target`.
 
-👉 [Full challenge + solution](./logs/2026-12-07.md)
+👉 [Full challenge + solution](./logs/2026-12-08.md)
 
-### 💡 Tip: Use `Array.prototype.findLast()` and `.findLastIndex()`
-ES2023 added `findLast` / `findLastIndex` — find the LAST matching element without reversing:
+### 💡 Tip: Optional chaining `?.` is your friend
+Replace verbose `&&` chains with `?.`:
 
 ---
 
@@ -24,6 +24,7 @@ ES2023 added `findLast` / `findLastIndex` — find the LAST matching element wit
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-08](./logs/2026-12-08.md)
 - [2026-12-07](./logs/2026-12-07.md)
 - [2026-12-06](./logs/2026-12-06.md)
 - [2026-12-05](./logs/2026-12-05.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-11-26](./logs/2026-11-26.md)
 - [2026-11-25](./logs/2026-11-25.md)
 - [2026-11-24](./logs/2026-11-24.md)
-- [2026-11-23](./logs/2026-11-23.md)
 
 ---
 
