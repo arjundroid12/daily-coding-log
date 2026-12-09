@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-163-blue)
+![Day](https://img.shields.io/badge/day-164-blue)
 
-## 📅 Today — Tuesday, December 8, 2026 (Day 163)
+## 📅 Today — Wednesday, December 9, 2026 (Day 164)
 
-### 🧠 Challenge: Reverse a String
-**Easy** · Strings
+### 🧠 Challenge: Count Character Frequencies
+**Easy** · Strings / Hash Maps
 
-Reverse a string without using the built-in `.reverse()` method.
+Return an object mapping each character in a string to its frequency. Case-sensitive.
 
-👉 [Full challenge + solution](./logs/2026-12-08.md)
+👉 [Full challenge + solution](./logs/2026-12-09.md)
 
-### 💡 Tip: Bit-shift for integer division by powers of 2
-Bit-shifting is faster than `Math.floor(n / 2)`:
+### 💡 Tip: Use `Set` for fast membership checks
+`Set.has()` is O(1), `Array.includes()` is O(n).
 
 ---
 
@@ -24,6 +24,7 @@ Bit-shifting is faster than `Math.floor(n / 2)`:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-09](./logs/2026-12-09.md)
 - [2026-12-08](./logs/2026-12-08.md)
 - [2026-12-07](./logs/2026-12-07.md)
 - [2026-12-06](./logs/2026-12-06.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-11-27](./logs/2026-11-27.md)
 - [2026-11-26](./logs/2026-11-26.md)
 - [2026-11-25](./logs/2026-11-25.md)
-- [2026-11-24](./logs/2026-11-24.md)
 
 ---
 
