@@ -8,15 +8,15 @@
 
 ## 📅 Today — Wednesday, December 9, 2026 (Day 164)
 
-### 🧠 Challenge: Count Character Frequencies
-**Easy** · Strings / Hash Maps
+### 🧠 Challenge: Reverse a String
+**Easy** · Strings
 
-Return an object mapping each character in a string to its frequency. Case-sensitive.
+Reverse a string without using the built-in `.reverse()` method.
 
 👉 [Full challenge + solution](./logs/2026-12-09.md)
 
-### 💡 Tip: Use `Set` for fast membership checks
-`Set.has()` is O(1), `Array.includes()` is O(n).
+### 💡 Tip: Use `Intl` APIs for locale-aware formatting
+Stop hardcoding date/number formats. Use `Intl`:
 
 ---
 
