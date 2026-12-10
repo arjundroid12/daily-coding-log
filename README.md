@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-164-blue)
+![Day](https://img.shields.io/badge/day-165-blue)
 
-## 📅 Today — Wednesday, December 9, 2026 (Day 164)
+## 📅 Today — Thursday, December 10, 2026 (Day 165)
 
-### 🧠 Challenge: Reverse a String
-**Easy** · Strings
+### 🧠 Challenge: Count Character Frequencies
+**Easy** · Strings / Hash Maps
 
-Reverse a string without using the built-in `.reverse()` method.
+Return an object mapping each character in a string to its frequency. Case-sensitive.
 
-👉 [Full challenge + solution](./logs/2026-12-09.md)
+👉 [Full challenge + solution](./logs/2026-12-10.md)
 
-### 💡 Tip: Use `Intl` APIs for locale-aware formatting
-Stop hardcoding date/number formats. Use `Intl`:
+### 💡 Tip: Use `Number.isFinite()` not `isFinite()`
+Global `isFinite()` coerces — `isFinite('42')` returns `true`. `Number.isFinite()` doesn't.
 
 ---
 
@@ -24,6 +24,7 @@ Stop hardcoding date/number formats. Use `Intl`:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-10](./logs/2026-12-10.md)
 - [2026-12-09](./logs/2026-12-09.md)
 - [2026-12-08](./logs/2026-12-08.md)
 - [2026-12-07](./logs/2026-12-07.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-11-28](./logs/2026-11-28.md)
 - [2026-11-27](./logs/2026-11-27.md)
 - [2026-11-26](./logs/2026-11-26.md)
-- [2026-11-25](./logs/2026-11-25.md)
 
 ---
 
