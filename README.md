@@ -8,15 +8,15 @@
 
 ## 📅 Today — Thursday, December 10, 2026 (Day 165)
 
-### 🧠 Challenge: Count Character Frequencies
-**Easy** · Strings / Hash Maps
+### 🧠 Challenge: Find Maximum in Array
+**Easy** · Arrays
 
-Return an object mapping each character in a string to its frequency. Case-sensitive.
+Find the maximum value in an array without using `Math.max()` or `.sort()`.
 
 👉 [Full challenge + solution](./logs/2026-12-10.md)
 
-### 💡 Tip: Use `Number.isFinite()` not `isFinite()`
-Global `isFinite()` coerces — `isFinite('42')` returns `true`. `Number.isFinite()` doesn't.
+### 💡 Tip: Optional chaining `?.` is your friend
+Replace verbose `&&` chains with `?.`:
 
 ---
 
