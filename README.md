@@ -8,15 +8,15 @@
 
 ## 📅 Today — Friday, December 11, 2026 (Day 166)
 
-### 🧠 Challenge: Binary Search
-**Medium** · Search Algorithms
+### 🧠 Challenge: Throttle Function
+**Medium** · Closures / Async
 
-Given a sorted array and a target value, return the index of the target (or -1 if not found). Must be O(log n) time.
+Implement a `throttle(func, limit)` function that ensures `func` is called at most once per `limit` ms.
 
 👉 [Full challenge + solution](./logs/2026-12-11.md)
 
-### 💡 Tip: Top-level `await` works in ES modules
-In `.mjs` files (or with `"type": "module"` in package.json), you can use `await` at the top level — no wrapping IIFE needed:
+### 💡 Tip: Use `??` (nullish coalescing) instead of `||` for default values
+`||` treats `0`, `''`, `false`, `NaN` as falsy — usually not what you want for defaults.
 
 ---
 
