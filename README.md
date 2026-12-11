@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-165-blue)
+![Day](https://img.shields.io/badge/day-166-blue)
 
-## 📅 Today — Thursday, December 10, 2026 (Day 165)
+## 📅 Today — Friday, December 11, 2026 (Day 166)
 
-### 🧠 Challenge: Find Maximum in Array
-**Easy** · Arrays
+### 🧠 Challenge: Binary Search
+**Medium** · Search Algorithms
 
-Find the maximum value in an array without using `Math.max()` or `.sort()`.
+Given a sorted array and a target value, return the index of the target (or -1 if not found). Must be O(log n) time.
 
-👉 [Full challenge + solution](./logs/2026-12-10.md)
+👉 [Full challenge + solution](./logs/2026-12-11.md)
 
-### 💡 Tip: Optional chaining `?.` is your friend
-Replace verbose `&&` chains with `?.`:
+### 💡 Tip: Top-level `await` works in ES modules
+In `.mjs` files (or with `"type": "module"` in package.json), you can use `await` at the top level — no wrapping IIFE needed:
 
 ---
 
@@ -24,6 +24,7 @@ Replace verbose `&&` chains with `?.`:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-11](./logs/2026-12-11.md)
 - [2026-12-10](./logs/2026-12-10.md)
 - [2026-12-09](./logs/2026-12-09.md)
 - [2026-12-08](./logs/2026-12-08.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-11-29](./logs/2026-11-29.md)
 - [2026-11-28](./logs/2026-11-28.md)
 - [2026-11-27](./logs/2026-11-27.md)
-- [2026-11-26](./logs/2026-11-26.md)
 
 ---
 
