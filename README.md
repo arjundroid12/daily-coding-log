@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-166-blue)
+![Day](https://img.shields.io/badge/day-167-blue)
 
-## 📅 Today — Friday, December 11, 2026 (Day 166)
+## 📅 Today — Saturday, December 12, 2026 (Day 167)
 
-### 🧠 Challenge: Throttle Function
-**Medium** · Closures / Async
+### 🧠 Challenge: Palindrome Check
+**Easy** · Strings
 
-Implement a `throttle(func, limit)` function that ensures `func` is called at most once per `limit` ms.
+Check if a string is a palindrome, ignoring case, spaces, and non-alphanumeric characters.
 
-👉 [Full challenge + solution](./logs/2026-12-11.md)
+👉 [Full challenge + solution](./logs/2026-12-12.md)
 
-### 💡 Tip: Use `??` (nullish coalescing) instead of `||` for default values
-`||` treats `0`, `''`, `false`, `NaN` as falsy — usually not what you want for defaults.
+### 💡 Tip: Tagged template literals for safe HTML
+Template literals can be tagged with a function that pre-processes parts:
 
 ---
 
@@ -24,6 +24,7 @@ Implement a `throttle(func, limit)` function that ensures `func` is called at mo
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-12](./logs/2026-12-12.md)
 - [2026-12-11](./logs/2026-12-11.md)
 - [2026-12-10](./logs/2026-12-10.md)
 - [2026-12-09](./logs/2026-12-09.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-01](./logs/2026-12-01.md)
 - [2026-11-29](./logs/2026-11-29.md)
 - [2026-11-28](./logs/2026-11-28.md)
-- [2026-11-27](./logs/2026-11-27.md)
 
 ---
 
