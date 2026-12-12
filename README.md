@@ -8,15 +8,15 @@
 
 ## 📅 Today — Saturday, December 12, 2026 (Day 167)
 
-### 🧠 Challenge: Palindrome Check
-**Easy** · Strings
+### 🧠 Challenge: Flatten Nested Array
+**Medium** · Recursion / Arrays
 
-Check if a string is a palindrome, ignoring case, spaces, and non-alphanumeric characters.
+Flatten a deeply nested array into a single-level array.
 
 👉 [Full challenge + solution](./logs/2026-12-12.md)
 
-### 💡 Tip: Tagged template literals for safe HTML
-Template literals can be tagged with a function that pre-processes parts:
+### 💡 Tip: Use `structuredClone()` for deep copies
+Stop writing `JSON.parse(JSON.stringify(obj))` — it loses Dates, Maps, Sets, undefined, functions, and chokes on circular refs.
 
 ---
 
