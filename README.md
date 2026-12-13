@@ -4,16 +4,16 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-167-blue)
+![Day](https://img.shields.io/badge/day-168-blue)
 
-## 📅 Today — Saturday, December 12, 2026 (Day 167)
+## 📅 Today — Sunday, December 13, 2026 (Day 168)
 
-### 🧠 Challenge: Flatten Nested Array
-**Medium** · Recursion / Arrays
+### 🧠 Challenge: Debounce Function
+**Medium** · Closures / Async
 
-Flatten a deeply nested array into a single-level array.
+Implement a `debounce(func, wait)` function that delays invoking `func` until `wait` ms have elapsed since the last call.
 
-👉 [Full challenge + solution](./logs/2026-12-12.md)
+👉 [Full challenge + solution](./logs/2026-12-13.md)
 
 ### 💡 Tip: Use `structuredClone()` for deep copies
 Stop writing `JSON.parse(JSON.stringify(obj))` — it loses Dates, Maps, Sets, undefined, functions, and chokes on circular refs.
@@ -24,6 +24,7 @@ Stop writing `JSON.parse(JSON.stringify(obj))` — it loses Dates, Maps, Sets, u
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-13](./logs/2026-12-13.md)
 - [2026-12-12](./logs/2026-12-12.md)
 - [2026-12-11](./logs/2026-12-11.md)
 - [2026-12-10](./logs/2026-12-10.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-02](./logs/2026-12-02.md)
 - [2026-12-01](./logs/2026-12-01.md)
 - [2026-11-29](./logs/2026-11-29.md)
-- [2026-11-28](./logs/2026-11-28.md)
 
 ---
 
