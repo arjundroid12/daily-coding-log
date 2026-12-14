@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-168-blue)
+![Day](https://img.shields.io/badge/day-169-blue)
 
-## 📅 Today — Sunday, December 13, 2026 (Day 168)
+## 📅 Today — Monday, December 14, 2026 (Day 169)
 
-### 🧠 Challenge: Merge Two Sorted Arrays
-**Medium** · Arrays / Two Pointers
+### 🧠 Challenge: Remove Duplicates from Array
+**Easy** · Arrays / Sets
 
-Given two sorted arrays `a` and `b`, merge them into a single sorted array.
+Return a new array with duplicates removed, preserving the order of first occurrence.
 
-👉 [Full challenge + solution](./logs/2026-12-13.md)
+👉 [Full challenge + solution](./logs/2026-12-14.md)
 
-### 💡 Tip: Use `Intl` APIs for locale-aware formatting
-Stop hardcoding date/number formats. Use `Intl`:
+### 💡 Tip: `Object.entries()` for key-value iteration
+Iterating an object's entries is cleaner than `for...in` + `hasOwnProperty` check:
 
 ---
 
@@ -24,6 +24,7 @@ Stop hardcoding date/number formats. Use `Intl`:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-14](./logs/2026-12-14.md)
 - [2026-12-13](./logs/2026-12-13.md)
 - [2026-12-12](./logs/2026-12-12.md)
 - [2026-12-11](./logs/2026-12-11.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-03](./logs/2026-12-03.md)
 - [2026-12-02](./logs/2026-12-02.md)
 - [2026-12-01](./logs/2026-12-01.md)
-- [2026-11-29](./logs/2026-11-29.md)
 
 ---
 
