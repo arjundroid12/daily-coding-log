@@ -8,15 +8,15 @@
 
 ## 📅 Today — Wednesday, December 16, 2026 (Day 171)
 
-### 🧠 Challenge: Palindrome Check
-**Easy** · Strings
+### 🧠 Challenge: Sum of Digits
+**Easy** · Math / Loops
 
-Check if a string is a palindrome, ignoring case, spaces, and non-alphanumeric characters.
+Given a non-negative integer, return the sum of its digits.
 
 👉 [Full challenge + solution](./logs/2026-12-16.md)
 
-### 💡 Tip: Avoid `forEach` when you need to `break` or `return`
-`forEach` doesn't support `break` or early return — use `for...of` instead:
+### 💡 Tip: Top-level `await` works in ES modules
+In `.mjs` files (or with `"type": "module"` in package.json), you can use `await` at the top level — no wrapping IIFE needed:
 
 ---
 
