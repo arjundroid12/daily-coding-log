@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-170-blue)
+![Day](https://img.shields.io/badge/day-171-blue)
 
-## 📅 Today — Tuesday, December 15, 2026 (Day 170)
+## 📅 Today — Wednesday, December 16, 2026 (Day 171)
 
-### 🧠 Challenge: Reverse a String
+### 🧠 Challenge: Palindrome Check
 **Easy** · Strings
 
-Reverse a string without using the built-in `.reverse()` method.
+Check if a string is a palindrome, ignoring case, spaces, and non-alphanumeric characters.
 
-👉 [Full challenge + solution](./logs/2026-12-15.md)
+👉 [Full challenge + solution](./logs/2026-12-16.md)
 
-### 💡 Tip: Bit-shift for integer division by powers of 2
-Bit-shifting is faster than `Math.floor(n / 2)`:
+### 💡 Tip: Avoid `forEach` when you need to `break` or `return`
+`forEach` doesn't support `break` or early return — use `for...of` instead:
 
 ---
 
@@ -24,6 +24,7 @@ Bit-shifting is faster than `Math.floor(n / 2)`:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-16](./logs/2026-12-16.md)
 - [2026-12-15](./logs/2026-12-15.md)
 - [2026-12-14](./logs/2026-12-14.md)
 - [2026-12-13](./logs/2026-12-13.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-05](./logs/2026-12-05.md)
 - [2026-12-04](./logs/2026-12-04.md)
 - [2026-12-03](./logs/2026-12-03.md)
-- [2026-12-02](./logs/2026-12-02.md)
 
 ---
 
