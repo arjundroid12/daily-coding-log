@@ -4,16 +4,16 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-171-blue)
+![Day](https://img.shields.io/badge/day-172-blue)
 
-## 📅 Today — Wednesday, December 16, 2026 (Day 171)
+## 📅 Today — Thursday, December 17, 2026 (Day 172)
 
-### 🧠 Challenge: Sum of Digits
-**Easy** · Math / Loops
+### 🧠 Challenge: Flatten Nested Array
+**Medium** · Recursion / Arrays
 
-Given a non-negative integer, return the sum of its digits.
+Flatten a deeply nested array into a single-level array.
 
-👉 [Full challenge + solution](./logs/2026-12-16.md)
+👉 [Full challenge + solution](./logs/2026-12-17.md)
 
 ### 💡 Tip: Top-level `await` works in ES modules
 In `.mjs` files (or with `"type": "module"` in package.json), you can use `await` at the top level — no wrapping IIFE needed:
@@ -24,6 +24,7 @@ In `.mjs` files (or with `"type": "module"` in package.json), you can use `await
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-17](./logs/2026-12-17.md)
 - [2026-12-16](./logs/2026-12-16.md)
 - [2026-12-15](./logs/2026-12-15.md)
 - [2026-12-14](./logs/2026-12-14.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-06](./logs/2026-12-06.md)
 - [2026-12-05](./logs/2026-12-05.md)
 - [2026-12-04](./logs/2026-12-04.md)
-- [2026-12-03](./logs/2026-12-03.md)
 
 ---
 
