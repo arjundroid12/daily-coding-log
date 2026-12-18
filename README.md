@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-172-blue)
+![Day](https://img.shields.io/badge/day-173-blue)
 
-## 📅 Today — Thursday, December 17, 2026 (Day 172)
+## 📅 Today — Friday, December 18, 2026 (Day 173)
 
-### 🧠 Challenge: Flatten Nested Array
-**Medium** · Recursion / Arrays
+### 🧠 Challenge: Anagram Check
+**Easy** · Strings / Sorting
 
-Flatten a deeply nested array into a single-level array.
+Check if two strings are anagrams (contain the same characters with the same frequencies).
 
-👉 [Full challenge + solution](./logs/2026-12-17.md)
+👉 [Full challenge + solution](./logs/2026-12-18.md)
 
-### 💡 Tip: Top-level `await` works in ES modules
-In `.mjs` files (or with `"type": "module"` in package.json), you can use `await` at the top level — no wrapping IIFE needed:
+### 💡 Tip: Use `crypto.randomUUID()` for IDs, not `Math.random()`
+For unique IDs, use the built-in crypto module:
 
 ---
 
@@ -24,6 +24,7 @@ In `.mjs` files (or with `"type": "module"` in package.json), you can use `await
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-18](./logs/2026-12-18.md)
 - [2026-12-17](./logs/2026-12-17.md)
 - [2026-12-16](./logs/2026-12-16.md)
 - [2026-12-15](./logs/2026-12-15.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-07](./logs/2026-12-07.md)
 - [2026-12-06](./logs/2026-12-06.md)
 - [2026-12-05](./logs/2026-12-05.md)
-- [2026-12-04](./logs/2026-12-04.md)
 
 ---
 
