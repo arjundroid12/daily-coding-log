@@ -8,15 +8,15 @@
 
 ## 📅 Today — Saturday, December 19, 2026 (Day 174)
 
-### 🧠 Challenge: Fibonacci (Efficient)
-**Medium** · Dynamic Programming
+### 🧠 Challenge: Capitalise Each Word
+**Easy** · Strings
 
-Return the nth Fibonacci number. F(0) = 0, F(1) = 1, F(n) = F(n-1) + F(n-2). Handle n up to 50 efficiently.
+Given a sentence, capitalise the first letter of each word.
 
 👉 [Full challenge + solution](./logs/2026-12-19.md)
 
-### 💡 Tip: Use `??` (nullish coalescing) instead of `||` for default values
-`||` treats `0`, `''`, `false`, `NaN` as falsy — usually not what you want for defaults.
+### 💡 Tip: Destructure with default values and renames
+You can provide defaults AND rename in one go:
 
 ---
 
