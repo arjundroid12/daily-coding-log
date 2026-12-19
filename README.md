@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-173-blue)
+![Day](https://img.shields.io/badge/day-174-blue)
 
-## 📅 Today — Friday, December 18, 2026 (Day 173)
+## 📅 Today — Saturday, December 19, 2026 (Day 174)
 
-### 🧠 Challenge: Anagram Check
-**Easy** · Strings / Sorting
+### 🧠 Challenge: Fibonacci (Efficient)
+**Medium** · Dynamic Programming
 
-Check if two strings are anagrams (contain the same characters with the same frequencies).
+Return the nth Fibonacci number. F(0) = 0, F(1) = 1, F(n) = F(n-1) + F(n-2). Handle n up to 50 efficiently.
 
-👉 [Full challenge + solution](./logs/2026-12-18.md)
+👉 [Full challenge + solution](./logs/2026-12-19.md)
 
-### 💡 Tip: Use `crypto.randomUUID()` for IDs, not `Math.random()`
-For unique IDs, use the built-in crypto module:
+### 💡 Tip: Use `??` (nullish coalescing) instead of `||` for default values
+`||` treats `0`, `''`, `false`, `NaN` as falsy — usually not what you want for defaults.
 
 ---
 
@@ -24,6 +24,7 @@ For unique IDs, use the built-in crypto module:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-19](./logs/2026-12-19.md)
 - [2026-12-18](./logs/2026-12-18.md)
 - [2026-12-17](./logs/2026-12-17.md)
 - [2026-12-16](./logs/2026-12-16.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-08](./logs/2026-12-08.md)
 - [2026-12-07](./logs/2026-12-07.md)
 - [2026-12-06](./logs/2026-12-06.md)
-- [2026-12-05](./logs/2026-12-05.md)
 
 ---
 
