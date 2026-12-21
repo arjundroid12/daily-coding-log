@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-175-blue)
+![Day](https://img.shields.io/badge/day-176-blue)
 
-## 📅 Today — Sunday, December 20, 2026 (Day 175)
+## 📅 Today — Monday, December 21, 2026 (Day 176)
 
 ### 🧠 Challenge: FizzBuzz
 **Easy** · Loops / Conditionals
 
 Print numbers 1 to 100. For multiples of 3, print 'Fizz' instead of the number. For multiples of 5, print 'Buzz'. For multiples of both 3 and 5, print 'FizzBuzz'.
 
-👉 [Full challenge + solution](./logs/2026-12-20.md)
+👉 [Full challenge + solution](./logs/2026-12-21.md)
 
-### 💡 Tip: Use `Number.isFinite()` not `isFinite()`
-Global `isFinite()` coerces — `isFinite('42')` returns `true`. `Number.isFinite()` doesn't.
+### 💡 Tip: Use `Array.from()` with a mapper for clean transforms
+`Array.from()` accepts a map function as its second argument — cleaner than `.map()` after `.fill()`.
 
 ---
 
@@ -24,6 +24,7 @@ Global `isFinite()` coerces — `isFinite('42')` returns `true`. `Number.isFinit
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-21](./logs/2026-12-21.md)
 - [2026-12-20](./logs/2026-12-20.md)
 - [2026-12-19](./logs/2026-12-19.md)
 - [2026-12-18](./logs/2026-12-18.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-10](./logs/2026-12-10.md)
 - [2026-12-09](./logs/2026-12-09.md)
 - [2026-12-08](./logs/2026-12-08.md)
-- [2026-12-07](./logs/2026-12-07.md)
 
 ---
 
