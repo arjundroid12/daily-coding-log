@@ -8,15 +8,15 @@
 
 ## 📅 Today — Tuesday, December 22, 2026 (Day 177)
 
-### 🧠 Challenge: Count Vowels
-**Easy** · Strings / Regex
+### 🧠 Challenge: Remove Duplicates from Array
+**Easy** · Arrays / Sets
 
-Count the number of vowels (a, e, i, o, u) in a string. Case-insensitive.
+Return a new array with duplicates removed, preserving the order of first occurrence.
 
 👉 [Full challenge + solution](./logs/2026-12-22.md)
 
-### 💡 Tip: Use `Array.from()` with a mapper for clean transforms
-`Array.from()` accepts a map function as its second argument — cleaner than `.map()` after `.fill()`.
+### 💡 Tip: Avoid `forEach` when you need to `break` or `return`
+`forEach` doesn't support `break` or early return — use `for...of` instead:
 
 ---
 
