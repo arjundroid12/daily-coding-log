@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-176-blue)
+![Day](https://img.shields.io/badge/day-177-blue)
 
-## 📅 Today — Monday, December 21, 2026 (Day 176)
+## 📅 Today — Tuesday, December 22, 2026 (Day 177)
 
-### 🧠 Challenge: Count Character Frequencies
-**Easy** · Strings / Hash Maps
+### 🧠 Challenge: Count Vowels
+**Easy** · Strings / Regex
 
-Return an object mapping each character in a string to its frequency. Case-sensitive.
+Count the number of vowels (a, e, i, o, u) in a string. Case-insensitive.
 
-👉 [Full challenge + solution](./logs/2026-12-21.md)
+👉 [Full challenge + solution](./logs/2026-12-22.md)
 
-### 💡 Tip: Use `crypto.randomUUID()` for IDs, not `Math.random()`
-For unique IDs, use the built-in crypto module:
+### 💡 Tip: Use `Array.from()` with a mapper for clean transforms
+`Array.from()` accepts a map function as its second argument — cleaner than `.map()` after `.fill()`.
 
 ---
 
@@ -24,6 +24,7 @@ For unique IDs, use the built-in crypto module:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-22](./logs/2026-12-22.md)
 - [2026-12-21](./logs/2026-12-21.md)
 - [2026-12-20](./logs/2026-12-20.md)
 - [2026-12-19](./logs/2026-12-19.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-11](./logs/2026-12-11.md)
 - [2026-12-10](./logs/2026-12-10.md)
 - [2026-12-09](./logs/2026-12-09.md)
-- [2026-12-08](./logs/2026-12-08.md)
 
 ---
 
