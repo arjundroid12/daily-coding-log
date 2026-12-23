@@ -8,15 +8,15 @@
 
 ## 📅 Today — Wednesday, December 23, 2026 (Day 178)
 
-### 🧠 Challenge: Palindrome Check
-**Easy** · Strings
+### 🧠 Challenge: Merge Two Sorted Arrays
+**Medium** · Arrays / Two Pointers
 
-Check if a string is a palindrome, ignoring case, spaces, and non-alphanumeric characters.
+Given two sorted arrays `a` and `b`, merge them into a single sorted array.
 
 👉 [Full challenge + solution](./logs/2026-12-23.md)
 
-### 💡 Tip: Tagged template literals for safe HTML
-Template literals can be tagged with a function that pre-processes parts:
+### 💡 Tip: `Array.prototype.at()` for negative indexing
+Forget `arr[arr.length - 1]` — use `.at(-1)`.
 
 ---
 
