@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-177-blue)
+![Day](https://img.shields.io/badge/day-178-blue)
 
-## 📅 Today — Tuesday, December 22, 2026 (Day 177)
+## 📅 Today — Wednesday, December 23, 2026 (Day 178)
 
-### 🧠 Challenge: Remove Duplicates from Array
-**Easy** · Arrays / Sets
+### 🧠 Challenge: Palindrome Check
+**Easy** · Strings
 
-Return a new array with duplicates removed, preserving the order of first occurrence.
+Check if a string is a palindrome, ignoring case, spaces, and non-alphanumeric characters.
 
-👉 [Full challenge + solution](./logs/2026-12-22.md)
+👉 [Full challenge + solution](./logs/2026-12-23.md)
 
-### 💡 Tip: Avoid `forEach` when you need to `break` or `return`
-`forEach` doesn't support `break` or early return — use `for...of` instead:
+### 💡 Tip: Tagged template literals for safe HTML
+Template literals can be tagged with a function that pre-processes parts:
 
 ---
 
@@ -24,6 +24,7 @@ Return a new array with duplicates removed, preserving the order of first occurr
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-23](./logs/2026-12-23.md)
 - [2026-12-22](./logs/2026-12-22.md)
 - [2026-12-21](./logs/2026-12-21.md)
 - [2026-12-20](./logs/2026-12-20.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-12](./logs/2026-12-12.md)
 - [2026-12-11](./logs/2026-12-11.md)
 - [2026-12-10](./logs/2026-12-10.md)
-- [2026-12-09](./logs/2026-12-09.md)
 
 ---
 
