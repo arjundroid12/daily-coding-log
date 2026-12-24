@@ -4,16 +4,16 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-178-blue)
+![Day](https://img.shields.io/badge/day-179-blue)
 
-## 📅 Today — Wednesday, December 23, 2026 (Day 178)
+## 📅 Today — Thursday, December 24, 2026 (Day 179)
 
-### 🧠 Challenge: Anagram Check
-**Easy** · Strings / Sorting
+### 🧠 Challenge: Reverse a String
+**Easy** · Strings
 
-Check if two strings are anagrams (contain the same characters with the same frequencies).
+Reverse a string without using the built-in `.reverse()` method.
 
-👉 [Full challenge + solution](./logs/2026-12-23.md)
+👉 [Full challenge + solution](./logs/2026-12-24.md)
 
 ### 💡 Tip: Use `AbortController` for cancellable fetch
 Need to cancel an in-flight fetch (e.g., user typed again)? Use `AbortController`:
@@ -24,6 +24,7 @@ Need to cancel an in-flight fetch (e.g., user typed again)? Use `AbortController
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-24](./logs/2026-12-24.md)
 - [2026-12-23](./logs/2026-12-23.md)
 - [2026-12-22](./logs/2026-12-22.md)
 - [2026-12-21](./logs/2026-12-21.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-13](./logs/2026-12-13.md)
 - [2026-12-12](./logs/2026-12-12.md)
 - [2026-12-11](./logs/2026-12-11.md)
-- [2026-12-10](./logs/2026-12-10.md)
 
 ---
 
