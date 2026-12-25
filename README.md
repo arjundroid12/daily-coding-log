@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-179-blue)
+![Day](https://img.shields.io/badge/day-180-blue)
 
-## 📅 Today — Thursday, December 24, 2026 (Day 179)
+## 📅 Today — Friday, December 25, 2026 (Day 180)
 
-### 🧠 Challenge: Reverse a String
-**Easy** · Strings
+### 🧠 Challenge: Sum of Digits
+**Easy** · Math / Loops
 
-Reverse a string without using the built-in `.reverse()` method.
+Given a non-negative integer, return the sum of its digits.
 
-👉 [Full challenge + solution](./logs/2026-12-24.md)
+👉 [Full challenge + solution](./logs/2026-12-25.md)
 
-### 💡 Tip: Use `AbortController` for cancellable fetch
-Need to cancel an in-flight fetch (e.g., user typed again)? Use `AbortController`:
+### 💡 Tip: Optional chaining `?.` is your friend
+Replace verbose `&&` chains with `?.`:
 
 ---
 
@@ -24,6 +24,7 @@ Need to cancel an in-flight fetch (e.g., user typed again)? Use `AbortController
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-25](./logs/2026-12-25.md)
 - [2026-12-24](./logs/2026-12-24.md)
 - [2026-12-23](./logs/2026-12-23.md)
 - [2026-12-22](./logs/2026-12-22.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-14](./logs/2026-12-14.md)
 - [2026-12-13](./logs/2026-12-13.md)
 - [2026-12-12](./logs/2026-12-12.md)
-- [2026-12-11](./logs/2026-12-11.md)
 
 ---
 
