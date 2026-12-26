@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-180-blue)
+![Day](https://img.shields.io/badge/day-181-blue)
 
-## 📅 Today — Friday, December 25, 2026 (Day 180)
+## 📅 Today — Saturday, December 26, 2026 (Day 181)
 
-### 🧠 Challenge: Sum of Digits
-**Easy** · Math / Loops
+### 🧠 Challenge: Two Sum
+**Easy** · Arrays / Hash Maps
 
-Given a non-negative integer, return the sum of its digits.
+Given an array of integers `nums` and an integer `target`, return the indices of the two numbers such that they add up to `target`.
 
-👉 [Full challenge + solution](./logs/2026-12-25.md)
+👉 [Full challenge + solution](./logs/2026-12-26.md)
 
-### 💡 Tip: Optional chaining `?.` is your friend
-Replace verbose `&&` chains with `?.`:
+### 💡 Tip: Use `structuredClone()` for deep copies
+Stop writing `JSON.parse(JSON.stringify(obj))` — it loses Dates, Maps, Sets, undefined, functions, and chokes on circular refs.
 
 ---
 
@@ -24,6 +24,7 @@ Replace verbose `&&` chains with `?.`:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-26](./logs/2026-12-26.md)
 - [2026-12-25](./logs/2026-12-25.md)
 - [2026-12-24](./logs/2026-12-24.md)
 - [2026-12-23](./logs/2026-12-23.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-15](./logs/2026-12-15.md)
 - [2026-12-14](./logs/2026-12-14.md)
 - [2026-12-13](./logs/2026-12-13.md)
-- [2026-12-12](./logs/2026-12-12.md)
 
 ---
 
