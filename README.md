@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-182-blue)
+![Day](https://img.shields.io/badge/day-183-blue)
 
-## 📅 Today — Sunday, December 27, 2026 (Day 182)
+## 📅 Today — Monday, December 28, 2026 (Day 183)
 
-### 🧠 Challenge: Palindrome Check
-**Easy** · Strings
+### 🧠 Challenge: FizzBuzz
+**Easy** · Loops / Conditionals
 
-Check if a string is a palindrome, ignoring case, spaces, and non-alphanumeric characters.
+Print numbers 1 to 100. For multiples of 3, print 'Fizz' instead of the number. For multiples of 5, print 'Buzz'. For multiples of both 3 and 5, print 'FizzBuzz'.
 
-👉 [Full challenge + solution](./logs/2026-12-27.md)
+👉 [Full challenge + solution](./logs/2026-12-28.md)
 
-### 💡 Tip: Use `Number.isFinite()` not `isFinite()`
-Global `isFinite()` coerces — `isFinite('42')` returns `true`. `Number.isFinite()` doesn't.
+### 💡 Tip: Use `Array.from()` with a mapper for clean transforms
+`Array.from()` accepts a map function as its second argument — cleaner than `.map()` after `.fill()`.
 
 ---
 
@@ -24,6 +24,7 @@ Global `isFinite()` coerces — `isFinite('42')` returns `true`. `Number.isFinit
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-28](./logs/2026-12-28.md)
 - [2026-12-27](./logs/2026-12-27.md)
 - [2026-12-26](./logs/2026-12-26.md)
 - [2026-12-25](./logs/2026-12-25.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-17](./logs/2026-12-17.md)
 - [2026-12-16](./logs/2026-12-16.md)
 - [2026-12-15](./logs/2026-12-15.md)
-- [2026-12-14](./logs/2026-12-14.md)
 
 ---
 
