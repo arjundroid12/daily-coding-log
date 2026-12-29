@@ -8,15 +8,15 @@
 
 ## 📅 Today — Tuesday, December 29, 2026 (Day 184)
 
-### 🧠 Challenge: Factorial
-**Easy** · Recursion
+### 🧠 Challenge: Sum of Digits
+**Easy** · Math / Loops
 
-Compute n! (n factorial) — the product of all positive integers up to n. Note: 0! = 1.
+Given a non-negative integer, return the sum of its digits.
 
 👉 [Full challenge + solution](./logs/2026-12-29.md)
 
-### 💡 Tip: Use `Number.isFinite()` not `isFinite()`
-Global `isFinite()` coerces — `isFinite('42')` returns `true`. `Number.isFinite()` doesn't.
+### 💡 Tip: Use `AbortController` for cancellable fetch
+Need to cancel an in-flight fetch (e.g., user typed again)? Use `AbortController`:
 
 ---
 
