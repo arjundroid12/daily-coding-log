@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-183-blue)
+![Day](https://img.shields.io/badge/day-184-blue)
 
-## 📅 Today — Monday, December 28, 2026 (Day 183)
+## 📅 Today — Tuesday, December 29, 2026 (Day 184)
 
-### 🧠 Challenge: Fibonacci (Efficient)
-**Medium** · Dynamic Programming
+### 🧠 Challenge: Factorial
+**Easy** · Recursion
 
-Return the nth Fibonacci number. F(0) = 0, F(1) = 1, F(n) = F(n-1) + F(n-2). Handle n up to 50 efficiently.
+Compute n! (n factorial) — the product of all positive integers up to n. Note: 0! = 1.
 
-👉 [Full challenge + solution](./logs/2026-12-28.md)
+👉 [Full challenge + solution](./logs/2026-12-29.md)
 
-### 💡 Tip: `Object.entries()` for key-value iteration
-Iterating an object's entries is cleaner than `for...in` + `hasOwnProperty` check:
+### 💡 Tip: Use `Number.isFinite()` not `isFinite()`
+Global `isFinite()` coerces — `isFinite('42')` returns `true`. `Number.isFinite()` doesn't.
 
 ---
 
@@ -24,6 +24,7 @@ Iterating an object's entries is cleaner than `for...in` + `hasOwnProperty` chec
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-29](./logs/2026-12-29.md)
 - [2026-12-28](./logs/2026-12-28.md)
 - [2026-12-27](./logs/2026-12-27.md)
 - [2026-12-26](./logs/2026-12-26.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-18](./logs/2026-12-18.md)
 - [2026-12-17](./logs/2026-12-17.md)
 - [2026-12-16](./logs/2026-12-16.md)
-- [2026-12-15](./logs/2026-12-15.md)
 
 ---
 
