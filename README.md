@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-184-blue)
+![Day](https://img.shields.io/badge/day-185-blue)
 
-## 📅 Today — Tuesday, December 29, 2026 (Day 184)
+## 📅 Today — Wednesday, December 30, 2026 (Day 185)
 
-### 🧠 Challenge: Sum of Digits
-**Easy** · Math / Loops
+### 🧠 Challenge: Valid Parentheses
+**Easy** · Stacks
 
-Given a non-negative integer, return the sum of its digits.
+Given a string containing just the characters `(`, `)`, `{`, `}`, `[`, `]`, determine if the input string is valid. Open brackets must be closed by the same type, in the correct order.
 
-👉 [Full challenge + solution](./logs/2026-12-29.md)
+👉 [Full challenge + solution](./logs/2026-12-30.md)
 
-### 💡 Tip: Use `AbortController` for cancellable fetch
-Need to cancel an in-flight fetch (e.g., user typed again)? Use `AbortController`:
+### 💡 Tip: Use `??` (nullish coalescing) instead of `||` for default values
+`||` treats `0`, `''`, `false`, `NaN` as falsy — usually not what you want for defaults.
 
 ---
 
@@ -24,6 +24,7 @@ Need to cancel an in-flight fetch (e.g., user typed again)? Use `AbortController
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-30](./logs/2026-12-30.md)
 - [2026-12-29](./logs/2026-12-29.md)
 - [2026-12-28](./logs/2026-12-28.md)
 - [2026-12-27](./logs/2026-12-27.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-19](./logs/2026-12-19.md)
 - [2026-12-18](./logs/2026-12-18.md)
 - [2026-12-17](./logs/2026-12-17.md)
-- [2026-12-16](./logs/2026-12-16.md)
 
 ---
 
