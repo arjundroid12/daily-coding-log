@@ -8,15 +8,15 @@
 
 ## 📅 Today — Thursday, December 31, 2026 (Day 186)
 
-### 🧠 Challenge: Two Sum
-**Easy** · Arrays / Hash Maps
+### 🧠 Challenge: Count Vowels
+**Easy** · Strings / Regex
 
-Given an array of integers `nums` and an integer `target`, return the indices of the two numbers such that they add up to `target`.
+Count the number of vowels (a, e, i, o, u) in a string. Case-insensitive.
 
 👉 [Full challenge + solution](./logs/2026-12-31.md)
 
-### 💡 Tip: `Promise.allSettled()` waits for all, never rejects
-Unlike `Promise.all()` which rejects on the first failure, `Promise.allSettled()` waits for all and reports status:
+### 💡 Tip: Tagged template literals for safe HTML
+Template literals can be tagged with a function that pre-processes parts:
 
 ---
 
