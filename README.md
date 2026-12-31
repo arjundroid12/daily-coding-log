@@ -4,16 +4,16 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-185-blue)
+![Day](https://img.shields.io/badge/day-186-blue)
 
-## 📅 Today — Wednesday, December 30, 2026 (Day 185)
+## 📅 Today — Thursday, December 31, 2026 (Day 186)
 
 ### 🧠 Challenge: Two Sum
 **Easy** · Arrays / Hash Maps
 
 Given an array of integers `nums` and an integer `target`, return the indices of the two numbers such that they add up to `target`.
 
-👉 [Full challenge + solution](./logs/2026-12-30.md)
+👉 [Full challenge + solution](./logs/2026-12-31.md)
 
 ### 💡 Tip: `Promise.allSettled()` waits for all, never rejects
 Unlike `Promise.all()` which rejects on the first failure, `Promise.allSettled()` waits for all and reports status:
@@ -24,6 +24,7 @@ Unlike `Promise.all()` which rejects on the first failure, `Promise.allSettled()
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2026-12-31](./logs/2026-12-31.md)
 - [2026-12-30](./logs/2026-12-30.md)
 - [2026-12-29](./logs/2026-12-29.md)
 - [2026-12-28](./logs/2026-12-28.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-20](./logs/2026-12-20.md)
 - [2026-12-19](./logs/2026-12-19.md)
 - [2026-12-18](./logs/2026-12-18.md)
-- [2026-12-17](./logs/2026-12-17.md)
 
 ---
 
