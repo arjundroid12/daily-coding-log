@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-186-blue)
+![Day](https://img.shields.io/badge/day-187-blue)
 
-## 📅 Today — Thursday, December 31, 2026 (Day 186)
+## 📅 Today — Friday, January 1, 2027 (Day 187)
 
-### 🧠 Challenge: Count Vowels
-**Easy** · Strings / Regex
+### 🧠 Challenge: Deep Clone Object
+**Medium** · Objects / Recursion
 
-Count the number of vowels (a, e, i, o, u) in a string. Case-insensitive.
+Deep-clone an object (including nested objects and arrays) without using `JSON.parse(JSON.stringify())` or `structuredClone()`.
 
-👉 [Full challenge + solution](./logs/2026-12-31.md)
+👉 [Full challenge + solution](./logs/2027-01-01.md)
 
-### 💡 Tip: Tagged template literals for safe HTML
-Template literals can be tagged with a function that pre-processes parts:
+### 💡 Tip: Use `Number.isFinite()` not `isFinite()`
+Global `isFinite()` coerces — `isFinite('42')` returns `true`. `Number.isFinite()` doesn't.
 
 ---
 
@@ -24,6 +24,7 @@ Template literals can be tagged with a function that pre-processes parts:
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2027-01-01](./logs/2027-01-01.md)
 - [2026-12-31](./logs/2026-12-31.md)
 - [2026-12-30](./logs/2026-12-30.md)
 - [2026-12-29](./logs/2026-12-29.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-21](./logs/2026-12-21.md)
 - [2026-12-20](./logs/2026-12-20.md)
 - [2026-12-19](./logs/2026-12-19.md)
-- [2026-12-18](./logs/2026-12-18.md)
 
 ---
 
