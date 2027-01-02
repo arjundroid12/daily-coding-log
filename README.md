@@ -4,19 +4,19 @@
 
 ![Daily Commit](https://github.com/arjundroid12/daily-coding-log/actions/workflows/daily.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Day](https://img.shields.io/badge/day-187-blue)
+![Day](https://img.shields.io/badge/day-188-blue)
 
-## 📅 Today — Friday, January 1, 2027 (Day 187)
+## 📅 Today — Saturday, January 2, 2027 (Day 188)
 
-### 🧠 Challenge: Valid Parentheses
-**Easy** · Stacks
+### 🧠 Challenge: Fibonacci (Efficient)
+**Medium** · Dynamic Programming
 
-Given a string containing just the characters `(`, `)`, `{`, `}`, `[`, `]`, determine if the input string is valid. Open brackets must be closed by the same type, in the correct order.
+Return the nth Fibonacci number. F(0) = 0, F(1) = 1, F(n) = F(n-1) + F(n-2). Handle n up to 50 efficiently.
 
-👉 [Full challenge + solution](./logs/2027-01-01.md)
+👉 [Full challenge + solution](./logs/2027-01-02.md)
 
-### 💡 Tip: Top-level `await` works in ES modules
-In `.mjs` files (or with `"type": "module"` in package.json), you can use `await` at the top level — no wrapping IIFE needed:
+### 💡 Tip: Use `Object.hasOwn(obj, key)` instead of `obj.hasOwnProperty(key)`
+Modern JS (ES2022) provides `Object.hasOwn(obj, key)` as a safer alternative to `obj.hasOwnProperty(key)`.
 
 ---
 
@@ -24,6 +24,7 @@ In `.mjs` files (or with `"type": "module"` in package.json), you can use `await
 
 All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 
+- [2027-01-02](./logs/2027-01-02.md)
 - [2027-01-01](./logs/2027-01-01.md)
 - [2026-12-31](./logs/2026-12-31.md)
 - [2026-12-30](./logs/2026-12-30.md)
@@ -37,7 +38,6 @@ All daily logs are saved in [`./logs/`](./logs/) as `YYYY-MM-DD.md` files.
 - [2026-12-22](./logs/2026-12-22.md)
 - [2026-12-21](./logs/2026-12-21.md)
 - [2026-12-20](./logs/2026-12-20.md)
-- [2026-12-19](./logs/2026-12-19.md)
 
 ---
 
